@@ -48,7 +48,7 @@ My journey started with curiosity about how data can answer real-world questions
 ## 📬 Let's Connect
 
 - **GitHub:** https://github.com/Bhoomikaraj14
-- **LinkedIn:** [Add your LinkedIn profile URL]
+- **LinkedIn:** https://www.linkedin.com/in/bhoomika-raj-097a70364/
 
 Thank you for visiting my portfolio!
 
